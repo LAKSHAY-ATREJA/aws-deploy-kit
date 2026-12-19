@@ -1,0 +1,6 @@
+# Copy to backend.hcl (git-ignored) with the values printed by infra/bootstrap.
+bucket       = "invoice-agent-tfstate-<account-id>"
+key          = "dev/terraform.tfstate"
+region       = "ap-southeast-2"
+use_lockfile = true
+encrypt      = true
